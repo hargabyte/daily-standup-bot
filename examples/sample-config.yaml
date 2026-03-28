@@ -1,0 +1,38 @@
+# Daily Standup Bot Configuration
+
+# Team members
+team_members:
+  - username: alice
+    name: Alice Smith
+    timezone: America/Los_Angeles
+
+  - username: bob
+    name: Bob Jones
+    timezone: America/New_York
+
+  - username: charlie
+    name: Charlie Brown
+    timezone: America/Chicago
+
+# Schedule
+schedule:
+  dm_time: "09:00"          # Send DMs at 9 AM (local time per user)
+  summary_time: "10:00"       # Post summary at 10 AM (team timezone)
+  reminder_time: "09:45"      # Remind non-responders at 9:45 AM
+  days: [Mon, Tue, Wed, Thu, Fri]  # Run Mon-Fri (skip weekends)
+  team_timezone: America/Los_Angeles  # Team timezone for summary posting
+
+# Channels
+channels:
+  summary_channel: "#team-standup"
+
+# Free tier settings
+free_tier:
+  enabled: true
+  max_team_size: 5  # Free tier supports up to 5 members
+
+# Beads integration (Pro feature - requires upgrade)
+beads_integration:
+  enabled: false
+  auto_link_tasks: false
+  workspace: "default"

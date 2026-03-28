@@ -1,0 +1,13 @@
+Good morning, Alice! Time for your daily standup 🌅
+
+Please reply with:
+1️⃣ What did you work on yesterday?
+2️⃣ What are you working on today?
+3️⃣ Any blockers?
+
+(Reply in this DM. I'll post a summary to #team-standup at the scheduled time.)
+
+Tips:
+• Be concise (1-2 sentences per section)
+• Mention specific tasks if relevant
+• Flag blockers early so the team can help
